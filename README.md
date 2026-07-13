@@ -114,7 +114,7 @@ See `results/` for dashboard screenshots.
 2. Run `sql/01_create_tables.sql` to build the schema in SQL Server
 3. Run `sql/02_load_data.sql` to load the cleaned data
 4. Run `sql/03_analysis_queries.sql` to reproduce the analysis
-5. Open `powerbi/amex_dashboard.pbix` in Power BI Desktop and refresh the connection
+5. Open `powerbi/cred_card__dashboard.pbix` in Power BI Desktop and refresh the connection
 
 ## Author
 
