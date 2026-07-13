@@ -1,0 +1,571 @@
+account_id,customer_id,card_type,credit_limit,open_date,account_status
+1000,1,Cash Back,2000,2025-10-02,Active
+1001,2,Business,15000,2024-02-07,Active
+1002,3,Travel Rewards,10000,2023-04-11,Active
+1003,3,Cash Back,8000,2024-07-06,Active
+1004,4,Platinum Charge,5000,2026-06-05,Delinquent
+1005,5,Travel Rewards,3000,2026-03-14,Active
+1006,6,Business,2000,2025-12-11,Active
+1007,7,Cash Back,5000,2025-10-26,Delinquent
+1008,8,Cash Back,10000,2024-03-08,Closed
+1009,8,Cash Back,10000,2024-09-16,Active
+1010,9,Platinum Charge,5000,2024-10-28,Active
+1011,10,Travel Rewards,10000,2025-09-16,Active
+1012,11,platinum charge,5000,2024-04-02,Active
+1013,12,Cash Back,25000,2026-01-23,Active
+1014,12,Business,25000,2026-04-20,Active
+1015,13,Travel Rewards,10000,2024-06-18,Active
+1016,14,Travel Rewards,3000,2023-10-20,Active
+1017,14,Platinum Charge,5000,2025-08-31,Active
+1018,15,Travel Rewards,5000,2025-02-25,Active
+1019,16,Cash Back,3000,2025-06-16,Active
+1020,16,Cash Back,2000,2025-05-06,Active
+1021,17,Business,5000,2026-04-23,Active
+1022,18,Platinum Charge,5000,2025-03-06,Active
+1023,19,Business,2000,2026-04-21,Active
+1024,20,Cash Back,3000,2025-11-20,Active
+1025,21,Travel Rewards,8000,2022-08-05,Active
+1026,22,Cash Back,3000,2026-04-07,Active
+1027,23,Business,2000,2022-11-10,Active
+1028,24,Platinum Charge,3000,2025-04-22,
+1029,25,Cash Back,2000,2026-01-05,Delinquent
+1030,26,Platinum Charge,8000,2026-03-07,Active
+1031,27,Business,2000,2024-12-22,Active
+1032,28,Business,5000,2025-07-11,Active
+1033,29,Business,8000,2026-05-10,Active
+1034,30,Cash Back,2000,2025-03-12,Active
+1035,31,Cash Back,5000,2026-03-20,Active
+1036,32,Travel Rewards,5000,2026-05-21,Active
+1037,33,Platinum Charge,3000,2024-06-18,Active
+1038,34,Business,15000,2026-01-17,Active
+1039,35,Cash Back,10000,2024-11-14,Active
+1040,35,platinum charge,25000,2023-09-29,Active
+1041,36,Platinum Charge,8000,2026-03-03,Closed
+1042,37,Platinum Charge,5000,2025-12-03,Delinquent
+1043,38,Travel Rewards,5000,2025-12-24,Active
+1044,38,Cash Back,3000,2025-09-03,Active
+1045,39,Platinum Charge,10000,2025-11-22,Active
+1046,40,Platinum Charge,5000,2025-07-31,Active
+1047,40,Cash Back,3000,2024-08-22,Active
+1048,41,Cash Back,2000,2026-03-02,Active
+1049,41,Travel Rewards,3000,2025-08-05,Delinquent
+1050,42,Cash Back,3000,2023-04-10,Active
+1051,43,Business,5000,2025-11-08,Active
+1052,44,Cash Back,15000,2026-05-29,Active
+1053,44,Business,25000,2026-04-08,Closed
+1054,45,Cash Back,2000,2024-02-06,Active
+1055,46,Business,5000,2024-03-11,Active
+1056,47,Cash Back,2000,2026-01-06,Active
+1057,48,Travel Rewards,3000,2025-12-03,Active
+1058,49,Cash Back,2000,2024-10-13,Active
+1059,50,business,2000,2026-02-28,Active
+1060,51,Business,25000,2025-07-15,Active
+1061,52,Travel Rewards,10000,2023-12-17,Active
+1062,53,Travel Rewards,10000,2023-05-19,Active
+1063,54,Cash Back,15000,2025-06-14,Active
+1064,55,Cash Back,5000,2025-12-03,Active
+1065,56,Business,25000,2026-05-31,Active
+1066,57,Cash Back,3000,2025-03-24,Active
+1067,58,Business,3000,2022-03-18,Active
+1068,58,Platinum Charge,0,2024-12-13,
+1069,59,Platinum Charge,5000,2024-01-12,Active
+1070,60,Cash Back,999999,2022-11-03,Active
+1071,61,business,2000,2025-12-06,Active
+1072,62,Business,3000,2025-04-01,Closed
+1073,63,Cash Back,10000,2026-02-18,Active
+1074,63,platinum charge,5000,2026-03-14,Active
+1075,64,travel rewards,5000,2026-04-30,Closed
+1076,65,Business,3000,2024-08-25,Active
+1077,66,Platinum Charge,5000,2026-03-11,Active
+1078,67,Cash Back,2000,2025-03-26,Active
+1079,68,Business,5000,2025-02-18,Delinquent
+1080,69,Cash Back,3000,2025-06-13,Active
+1081,70,Business,25000,2026-05-23,Active
+1082,71,Cash Back,5000,2026-03-12,Active
+1083,71,Travel Rewards,8000,2024-11-09,Active
+1084,72,Travel Rewards,3000,2026-05-22,Active
+1085,73,Business,2000,2024-08-22,Active
+1086,74,Platinum Charge,8000,2026-06-07,Active
+1087,75,Platinum Charge,10000,2026-01-10,Active
+1088,75,Business,10000,2026-04-12,Active
+1089,76,Business,10000,2022-12-14,Closed
+1090,77,platinum charge,10000,2025-07-21,Active
+1091,78,Travel Rewards,2000,2025-09-16,Active
+1092,79,Cash Back,5000,2023-04-11,Active
+1093,79,platinum charge,5000,2023-08-13,Active
+1094,80,Platinum Charge,2000,2025-09-11,Active
+1095,81,Platinum Charge,25000,2026-01-26,Active
+1096,82,Cash Back,5000,2025-01-11,Active
+1097,83,Travel Rewards,3000,2024-10-18,Active
+1098,83,Travel Rewards,3000,2025-08-14,Active
+1099,84,Business,0,2022-03-11,Active
+1100,85,Cash Back,3000,2026-06-08,Active
+1101,86,Platinum Charge,5000,2024-11-26,Active
+1102,87,Cash Back,8000,2025-07-02,Active
+1103,88,Travel Rewards,5000,2026-02-07,Active
+1104,89,Platinum Charge,15000,2023-06-15,Active
+1105,89,Cash Back,15000,2024-12-28,Active
+1106,90,Platinum Charge,3000,2026-04-27,Active
+1107,91,Platinum Charge,2000,2025-08-21,Active
+1108,91,platinum charge,2000,2025-09-24,Active
+1109,92,Travel Rewards,10000,2024-04-20,Active
+1110,92,Cash Back,8000,2023-06-22,Active
+1111,93,Platinum Charge,10000,2026-01-02,Active
+1112,94,Cash Back,10000,2023-08-18,Active
+1113,95,Cash Back,5000,2026-04-08,Active
+1114,96,Business,2000,2026-03-20,Active
+1115,97,travel rewards,5000,2024-10-04,Active
+1116,98,cash back,5000,2024-01-23,Active
+1117,99,Platinum Charge,2000,2024-10-24,Active
+1118,100,Cash Back,2000,2022-12-03,Active
+1119,101,Platinum Charge,2000,2025-11-06,Active
+1120,102,Platinum Charge,999999,2026-03-05,Active
+1121,102,travel rewards,5000,2026-05-01,Active
+1122,103,business,3000,2025-12-25,Active
+1123,103,cash back,3000,2025-08-16,
+1124,104,Business,5000,2024-07-22,
+1125,104,Platinum Charge,2000,2025-05-22,Active
+1126,105,Business,10000,2026-06-05,Active
+1127,106,Platinum Charge,5000,2025-11-27,Active
+1128,107,Travel Rewards,3000,2024-09-13,Active
+1129,108,Travel Rewards,8000,2025-07-09,Active
+1130,109,Business,3000,2023-09-13,Active
+1131,110,Cash Back,2000,2025-10-23,Active
+1132,111,Travel Rewards,5000,2025-10-07,Active
+1133,112,Cash Back,2000,2025-10-22,Active
+1134,113,Travel Rewards,15000,2022-01-21,Active
+1135,114,Cash Back,8000,2026-04-05,Active
+1136,115,cash back,8000,2024-04-09,Active
+1137,116,platinum charge,15000,2024-11-03,Active
+1138,117,Platinum Charge,10000,2025-08-08,Closed
+1139,118,Travel Rewards,0,2024-08-06,Active
+1140,119,Travel Rewards,10000,2026-03-22,Active
+1141,120,Business,2000,2025-03-15,Closed
+1142,121,Business,5000,2025-12-19,Active
+1143,121,Cash Back,8000,2025-12-13,Active
+1144,122,Business,10000,2025-10-08,Active
+1145,123,Cash Back,2000,2026-02-02,Active
+1146,123,Business,5000,2025-08-29,Delinquent
+1147,124,Cash Back,2000,2025-08-26,Active
+1148,124,Platinum Charge,3000,2026-05-26,Active
+1149,125,platinum charge,3000,2025-10-26,Active
+1150,126,Platinum Charge,2000,2026-03-29,Closed
+1151,126,Travel Rewards,3000,2024-10-31,Active
+1152,127,Cash Back,5000,2023-07-14,Active
+1153,128,platinum charge,25000,2026-01-17,Active
+1154,129,Platinum Charge,2000,2023-11-14,Active
+1155,130,Cash Back,5000,2022-07-25,Active
+1156,131,platinum charge,5000,2024-05-17,Active
+1157,132,Travel Rewards,-1,2026-02-04,Active
+1158,133,Business,3000,2025-06-14,Delinquent
+1159,134,Business,5000,2025-08-17,Active
+1160,135,platinum charge,10000,2026-05-24,Active
+1161,136,cash back,5000,2025-07-22,Active
+1162,137,Platinum Charge,3000,2024-07-13,Active
+1163,138,Platinum Charge,8000,2024-04-27,
+1164,139,Business,5000,2026-05-10,Active
+1165,139,Cash Back,5000,2025-10-28,Active
+1166,140,Business,15000,2026-04-26,Active
+1167,141,cash back,25000,2023-01-16,Active
+1168,142,Platinum Charge,2000,2026-04-12,Active
+1169,143,Business,3000,2024-09-24,Delinquent
+1170,144,Platinum Charge,2000,2024-05-02,Active
+1171,145,Business,5000,2022-12-13,Active
+1172,145,Travel Rewards,3000,2024-12-01,Active
+1173,146,Platinum Charge,2000,2023-08-12,Active
+1174,147,cash back,5000,2022-05-26,Active
+1175,147,Travel Rewards,10000,2023-08-14,Active
+1176,148,Platinum Charge,2000,2025-05-18,Active
+1177,149,Travel Rewards,3000,2026-05-14,Active
+1178,150,Travel Rewards,3000,2022-09-15,Active
+1179,151,Platinum Charge,10000,2025-08-29,Active
+1180,152,Business,3000,2025-10-24,Active
+1181,153,cash back,2000,2025-07-21,Active
+1182,154,Travel Rewards,2000,2024-03-30,Active
+1183,155,platinum charge,15000,2024-09-03,Active
+1184,156,Cash Back,3000,2025-10-08,Active
+1185,157,Travel Rewards,8000,2026-05-09,Delinquent
+1186,158,travel rewards,8000,2026-05-28,Active
+1187,159,Business,5000,2026-05-08,Active
+1188,160,Travel Rewards,10000,2024-11-10,Closed
+1189,160,Business,8000,2026-04-06,Active
+1190,161,Travel Rewards,3000,2025-06-24,Active
+1191,162,Travel Rewards,8000,2025-11-26,Active
+1192,163,Business,5000,2026-05-27,Active
+1193,164,Cash Back,2000,2023-12-27,Active
+1194,164,Travel Rewards,5000,2026-04-18,Active
+1195,165,Platinum Charge,2000,2022-07-22,Active
+1196,166,Business,8000,2025-10-29,Active
+1197,167,Travel Rewards,3000,2025-05-08,Active
+1198,168,Business,3000,2025-03-18,Active
+1199,169,Business,2000,2026-04-16,Closed
+1200,170,Travel Rewards,10000,2025-12-10,Closed
+1201,171,Business,8000,2025-07-25,Active
+1202,172,Platinum Charge,3000,2024-11-28,Active
+1203,173,cash back,2000,2026-04-21,Active
+1204,174,Platinum Charge,2000,2025-10-31,Active
+1205,175,Business,8000,2023-08-28,Active
+1206,176,Business,5000,2025-11-16,Active
+1207,177,Business,10000,2023-12-26,Active
+1208,178,Travel Rewards,3000,2024-12-09,Active
+1209,179,Cash Back,10000,2023-03-04,Active
+1210,180,Business,2000,2025-01-16,Active
+1211,181,Travel Rewards,2000,2025-11-06,Active
+1212,182,Cash Back,3000,2023-05-22,Active
+1213,183,Business,25000,2026-06-07,Active
+1214,183,Cash Back,10000,2026-05-15,Active
+1215,184,Platinum Charge,15000,2024-05-14,Active
+1216,185,Cash Back,2000,2026-03-02,Active
+1217,186,Platinum Charge,8000,2025-09-11,Active
+1218,187,Travel Rewards,5000,2024-12-09,Active
+1219,188,Platinum Charge,5000,2024-07-30,Active
+1220,189,Travel Rewards,5000,2025-07-26,Active
+1221,190,Travel Rewards,5000,2026-04-20,Active
+1222,190,Platinum Charge,3000,2025-12-09,Active
+1223,191,Business,2000,2026-06-01,Active
+1224,192,Travel Rewards,15000,2024-01-10,Active
+1225,193,Cash Back,10000,2025-06-15,Active
+1226,193,Cash Back,10000,2022-07-23,Active
+1227,194,Travel Rewards,5000,2024-04-02,Closed
+1228,195,Cash Back,3000,2025-09-29,Active
+1229,196,Business,2000,2026-05-23,Active
+1230,196,Business,5000,2026-01-11,Active
+1231,197,Cash Back,5000,2024-08-27,Active
+1232,198,Business,25000,2023-04-12,Active
+1233,199,Business,10000,2024-01-03,Active
+1234,200,Cash Back,8000,2023-05-04,Active
+1235,200,business,8000,2026-02-28,Active
+1236,201,Travel Rewards,8000,2025-09-17,Active
+1237,202,Business,2000,2024-04-26,Closed
+1238,203,Business,5000,2026-06-10,Active
+1239,204,travel rewards,15000,2026-02-06,Active
+1240,204,Cash Back,25000,2025-10-14,Active
+1241,205,Travel Rewards,8000,2026-02-23,Active
+1242,206,business,2000,2024-02-24,Active
+1243,207,Business,2000,2022-11-10,Active
+1244,208,Travel Rewards,8000,2024-05-10,Active
+1245,209,Cash Back,3000,2026-03-06,Active
+1246,210,Cash Back,3000,2024-02-03,Active
+1247,211,Platinum Charge,2000,2024-01-04,Active
+1248,212,Platinum Charge,5000,2023-12-28,Active
+1249,213,business,5000,2025-09-25,Active
+1250,214,Cash Back,3000,2024-11-22,Active
+1251,215,Travel Rewards,5000,2024-05-22,Active
+1252,215,Platinum Charge,10000,2024-06-20,Active
+1253,216,Travel Rewards,2000,2024-04-30,Active
+1254,217,Business,5000,2025-09-24,Active
+1255,218,business,5000,2023-01-07,Active
+1256,219,Platinum Charge,8000,2023-02-24,Active
+1257,220,Cash Back,5000,2026-05-23,Active
+1258,221,Cash Back,10000,2025-10-24,Active
+1259,222,Platinum Charge,5000,2026-04-29,Active
+1260,223,Travel Rewards,2000,2023-04-16,Active
+1261,224,Business,3000,2025-11-23,Active
+1262,224,Platinum Charge,3000,2025-10-03,Delinquent
+1263,225,Platinum Charge,5000,2024-08-26,Active
+1264,226,Platinum Charge,5000,2025-04-29,Active
+1265,227,Platinum Charge,10000,2026-06-11,Closed
+1266,228,Platinum Charge,2000,2025-04-16,Active
+1267,229,Platinum Charge,10000,2025-12-24,Active
+1268,230,Business,8000,2024-02-14,Active
+1269,231,Cash Back,8000,2023-07-10,Active
+1270,232,Platinum Charge,3000,2026-05-01,Active
+1271,233,travel rewards,10000,2026-05-09,Active
+1272,234,Travel Rewards,5000,2026-05-08,Active
+1273,235,Travel Rewards,3000,2024-08-19,Active
+1274,236,Cash Back,5000,2024-06-07,Active
+1275,237,Platinum Charge,5000,2026-01-29,Active
+1276,238,Travel Rewards,3000,2026-03-28,Active
+1277,238,travel rewards,5000,2026-04-30,Closed
+1278,239,Travel Rewards,999999,2025-05-04,Active
+1279,240,Business,2000,2026-03-18,Delinquent
+1280,241,Platinum Charge,15000,2025-06-25,Active
+1281,242,Travel Rewards,25000,2024-08-18,Active
+1282,243,Business,10000,2024-09-30,Active
+1283,244,Cash Back,3000,2024-11-04,Active
+1284,245,Business,5000,2026-04-04,Active
+1285,246,Platinum Charge,25000,2024-07-22,Active
+1286,247,Business,5000,2023-10-28,
+1287,248,Business,15000,2026-04-11,Active
+1288,249,Business,25000,2026-01-14,Active
+1289,250,Cash Back,15000,2024-12-08,Active
+1290,251,Travel Rewards,5000,2022-10-20,Active
+1291,252,Cash Back,3000,2026-03-02,Active
+1292,253,Travel Rewards,10000,2023-08-05,Active
+1293,254,Platinum Charge,2000,2023-09-19,Active
+1294,255,Travel Rewards,5000,2024-04-02,Active
+1295,256,Cash Back,10000,2025-11-21,Active
+1296,257,Cash Back,10000,2025-08-22,Delinquent
+1297,258,Travel Rewards,5000,2022-05-27,Active
+1298,259,Platinum Charge,8000,2024-10-21,Closed
+1299,260,Platinum Charge,5000,2025-12-22,Closed
+1300,261,Platinum Charge,5000,2025-02-23,Closed
+1301,262,Platinum Charge,0,2025-07-10,Active
+1302,263,Business,5000,2026-05-21,Active
+1303,264,Business,2000,2026-02-17,Active
+1304,265,Business,25000,2026-03-31,Active
+1305,266,Travel Rewards,5000,2023-02-17,Active
+1306,267,Business,10000,2025-12-23,Active
+1307,268,Travel Rewards,8000,2023-11-14,Active
+1308,269,Cash Back,3000,2023-11-04,Active
+1309,270,platinum charge,3000,2024-04-22,Active
+1310,271,Platinum Charge,5000,2024-03-08,Active
+1311,271,Business,10000,2026-05-14,Active
+1312,272,Travel Rewards,5000,2026-05-17,Active
+1313,273,Platinum Charge,10000,2025-08-01,Active
+1314,274,Platinum Charge,15000,2025-09-28,Active
+1315,274,Business,10000,2025-01-04,Active
+1316,275,Platinum Charge,2000,2026-06-11,Active
+1317,276,Business,5000,2025-10-14,Active
+1318,277,Cash Back,8000,2024-12-31,Active
+1319,278,Business,10000,2025-10-25,Active
+1320,279,Cash Back,10000,2026-05-26,Active
+1321,280,Cash Back,10000,2025-01-01,Active
+1322,281,Platinum Charge,25000,2026-01-11,Active
+1323,282,Cash Back,2000,2025-07-07,Active
+1324,283,Cash Back,3000,2024-10-25,Active
+1325,284,Travel Rewards,5000,2024-01-30,Active
+1326,285,Travel Rewards,8000,2025-11-20,Active
+1327,286,Cash Back,3000,2024-06-09,Active
+1328,287,Travel Rewards,5000,2026-03-14,Active
+1329,288,Platinum Charge,5000,2026-05-25,Active
+1330,288,Cash Back,3000,2023-02-13,Active
+1331,289,Platinum Charge,3000,2026-05-06,Active
+1332,290,Platinum Charge,10000,2026-01-04,Active
+1333,291,Platinum Charge,2000,2025-08-01,
+1334,292,Business,3000,2024-05-23,Active
+1335,293,Business,10000,2026-02-01,Active
+1336,294,Cash Back,3000,2023-07-30,Active
+1337,295,Cash Back,2000,2026-05-15,Active
+1338,296,Business,2000,2025-05-04,Delinquent
+1339,297,Travel Rewards,5000,2025-12-16,
+1340,297,Travel Rewards,10000,2024-09-23,Delinquent
+1341,298,Platinum Charge,5000,2022-07-07,Active
+1342,299,Cash Back,8000,2024-03-06,Active
+1343,300,Cash Back,3000,2024-10-20,Closed
+1344,301,Travel Rewards,5000,2022-03-23,Active
+1345,302,Travel Rewards,2000,2025-11-23,Closed
+1346,303,Business,3000,2025-09-20,Active
+1347,304,travel rewards,8000,2023-03-11,Active
+1348,305,Platinum Charge,10000,2025-09-18,Active
+1349,306,Platinum Charge,15000,2026-05-06,Active
+1350,307,Business,3000,2023-08-25,Active
+1351,308,Platinum Charge,2000,2022-02-01,Active
+1352,309,Business,8000,2025-05-10,Active
+1353,310,Platinum Charge,3000,2026-03-29,Closed
+1354,310,cash back,3000,2025-09-03,
+1355,311,Travel Rewards,2000,2024-06-05,Active
+1356,311,Cash Back,2000,2025-02-13,Closed
+1357,312,Travel Rewards,2000,2026-06-08,Active
+1358,312,Business,5000,2026-05-22,Active
+1359,313,Platinum Charge,2000,2024-06-17,Active
+1360,314,Travel Rewards,10000,2025-01-21,Active
+1361,315,Cash Back,8000,2023-04-02,
+1362,316,Platinum Charge,8000,2025-05-23,Active
+1363,317,Platinum Charge,3000,2026-03-19,Active
+1364,318,Platinum Charge,5000,2026-06-06,Active
+1365,318,Platinum Charge,2000,2023-10-10,Active
+1366,319,Platinum Charge,2000,2026-04-20,Active
+1367,320,Cash Back,2000,2025-10-08,Active
+1368,321,Travel Rewards,3000,2025-09-24,Active
+1369,322,Travel Rewards,5000,2025-12-20,Active
+1370,323,Platinum Charge,8000,2025-12-19,Active
+1371,324,Platinum Charge,2000,2026-05-02,Closed
+1372,325,Platinum Charge,25000,2026-01-18,Active
+1373,326,Cash Back,10000,2023-12-20,Active
+1374,326,cash back,5000,2025-01-27,Active
+1375,327,Platinum Charge,10000,2025-08-22,Active
+1376,328,business,10000,2026-02-04,Active
+1377,329,Business,3000,2025-09-19,Active
+1378,330,Cash Back,2000,2022-05-03,Active
+1379,331,Cash Back,3000,2024-03-02,Delinquent
+1380,332,Travel Rewards,8000,2026-03-02,Active
+1381,333,Platinum Charge,5000,2022-07-02,Active
+1382,334,Platinum Charge,3000,2023-12-06,Active
+1383,335,Cash Back,999999,2023-12-11,Active
+1384,336,Travel Rewards,2000,2025-11-11,Active
+1385,337,Platinum Charge,10000,2026-01-27,Active
+1386,338,Platinum Charge,5000,2024-07-31,Active
+1387,338,travel rewards,10000,2024-05-23,Active
+1388,339,Business,5000,2024-04-03,Active
+1389,340,Cash Back,3000,2026-03-30,Active
+1390,341,Business,3000,2025-05-28,Active
+1391,342,Cash Back,5000,2025-09-15,Active
+1392,343,Platinum Charge,5000,2025-10-22,Active
+1393,344,Business,2000,2023-10-18,Delinquent
+1394,345,Travel Rewards,2000,2026-02-13,Delinquent
+1395,346,Business,10000,2025-11-24,Active
+1396,347,Business,10000,2025-12-18,Active
+1397,348,Platinum Charge,2000,2026-04-21,Active
+1398,349,Cash Back,2000,2026-02-28,Active
+1399,350,Cash Back,8000,2023-08-25,Active
+1400,351,Platinum Charge,3000,2025-11-24,Active
+1401,352,cash back,15000,2025-09-14,Delinquent
+1402,352,Travel Rewards,10000,2024-04-17,Active
+1403,353,Travel Rewards,10000,2024-10-30,Active
+1404,354,Cash Back,2000,2025-11-28,Active
+1405,355,Platinum Charge,5000,2025-05-24,Delinquent
+1406,355,Platinum Charge,2000,2025-12-06,Active
+1407,356,business,10000,2026-01-21,Closed
+1408,357,Platinum Charge,2000,2026-02-01,Active
+1409,358,platinum charge,10000,2023-11-12,Active
+1410,359,Business,25000,2026-02-15,Delinquent
+1411,360,Cash Back,8000,2023-05-20,Active
+1412,361,Platinum Charge,3000,2024-05-25,Active
+1413,362,Cash Back,5000,2023-06-18,Active
+1414,363,Cash Back,2000,2025-01-02,Active
+1415,364,Travel Rewards,3000,2026-04-09,Active
+1416,365,Travel Rewards,25000,2024-09-17,Closed
+1417,366,Cash Back,2000,2025-10-04,Active
+1418,367,Business,10000,2024-09-04,Active
+1419,368,Business,10000,2025-12-25,Active
+1420,369,Cash Back,5000,2024-08-17,Active
+1421,370,Platinum Charge,2000,2025-07-09,Active
+1422,371,Travel Rewards,5000,2023-09-14,
+1423,372,Travel Rewards,5000,2024-11-29,Active
+1424,373,Business,3000,2023-08-16,Active
+1425,374,Business,8000,2025-12-06,Active
+1426,375,Travel Rewards,2000,2026-03-03,Closed
+1427,376,Travel Rewards,3000,2024-03-24,Active
+1428,377,Cash Back,8000,2023-12-01,Closed
+1429,378,cash back,3000,2025-06-09,Active
+1430,379,Business,10000,2026-02-04,Active
+1431,380,Cash Back,2000,2026-01-10,Active
+1432,381,Travel Rewards,2000,2024-10-29,Active
+1433,382,Travel Rewards,5000,2025-05-05,Active
+1434,383,Cash Back,10000,2025-03-26,Active
+1435,384,travel rewards,10000,2025-03-17,Active
+1436,385,Business,8000,2023-12-19,Active
+1437,386,Cash Back,10000,2026-01-07,Active
+1438,386,Business,10000,2024-08-30,Active
+1439,387,Platinum Charge,2000,2026-01-11,Active
+1440,388,Platinum Charge,3000,2025-06-13,Active
+1441,389,Business,10000,2025-01-22,Active
+1442,389,Travel Rewards,10000,2024-11-17,Closed
+1443,390,Business,8000,2025-03-23,Active
+1444,391,Cash Back,15000,2025-07-01,Active
+1445,392,Platinum Charge,5000,2024-12-10,Delinquent
+1446,393,Business,2000,2025-08-08,Active
+1447,394,Cash Back,5000,2022-02-21,Active
+1448,395,Business,3000,2026-05-30,Active
+1449,396,Cash Back,15000,2025-04-27,Active
+1450,397,Platinum Charge,25000,2024-12-23,Active
+1451,398,Business,0,2025-04-08,Active
+1452,399,platinum charge,5000,2025-12-10,Active
+1453,400,Business,10000,2025-03-29,Active
+1454,401,Business,2000,2022-10-01,Active
+1455,402,Cash Back,15000,2022-03-01,Active
+1456,403,Platinum Charge,3000,2024-09-17,Active
+1457,404,platinum charge,8000,2024-11-12,Delinquent
+1458,405,business,3000,2026-02-08,Active
+1459,405,Travel Rewards,3000,2026-03-12,Active
+1460,406,Travel Rewards,25000,2026-03-11,Active
+1461,407,business,5000,2026-01-19,Active
+1462,407,platinum charge,5000,2022-07-15,Delinquent
+1463,408,Cash Back,2000,2026-05-02,Active
+1464,409,Business,25000,2023-06-18,Active
+1465,410,Platinum Charge,2000,2025-11-13,Active
+1466,410,Business,3000,2025-08-20,Active
+1467,411,cash back,3000,2025-10-11,Active
+1468,412,Business,25000,2026-04-02,Delinquent
+1469,413,Business,15000,2026-03-19,Active
+1470,414,Cash Back,5000,2025-01-11,Active
+1471,415,Platinum Charge,-1,2025-02-21,Active
+1472,415,Travel Rewards,10000,2025-09-01,Active
+1473,416,Business,3000,2026-06-05,Active
+1474,417,Cash Back,2000,2025-11-23,Delinquent
+1475,418,Travel Rewards,3000,2024-05-17,Active
+1476,419,Cash Back,8000,2022-02-03,Active
+1477,420,Platinum Charge,10000,2024-12-06,Active
+1478,421,Cash Back,10000,2022-01-27,Active
+1479,422,Cash Back,5000,2024-02-08,Active
+1480,423,travel rewards,5000,2026-06-11,Active
+1481,424,Platinum Charge,3000,2025-01-27,Active
+1482,425,Platinum Charge,3000,2026-03-29,Active
+1483,426,Business,5000,2026-04-16,Active
+1484,427,Travel Rewards,3000,2026-05-30,Closed
+1485,427,Cash Back,3000,2025-04-25,Active
+1486,428,Cash Back,15000,2024-12-01,Active
+1487,429,Platinum Charge,3000,2024-06-14,Active
+1488,430,Platinum Charge,2000,2025-04-19,Active
+1489,431,Travel Rewards,5000,2023-06-17,Active
+1490,432,Business,10000,2026-03-13,Closed
+1491,433,Travel Rewards,5000,2025-12-20,Active
+1492,434,Travel Rewards,5000,2026-05-11,Active
+1493,435,Cash Back,5000,2025-12-20,Active
+1494,436,Cash Back,5000,2025-07-30,Active
+1495,437,Cash Back,2000,2023-12-09,Active
+1496,438,Platinum Charge,10000,2025-07-15,Active
+1497,439,Cash Back,10000,2024-03-15,Active
+1498,440,Cash Back,5000,2022-03-28,Active
+1499,441,Business,3000,2026-06-02,Active
+1500,442,Platinum Charge,25000,2025-09-01,Delinquent
+1501,443,Platinum Charge,3000,2022-12-24,Active
+1502,444,Travel Rewards,2000,2026-06-04,Active
+1503,445,Travel Rewards,5000,2025-07-02,Active
+1504,446,Platinum Charge,10000,2025-12-01,Closed
+1505,446,Business,25000,2025-08-27,Active
+1506,447,Platinum Charge,10000,2023-08-05,Active
+1507,447,Platinum Charge,10000,2024-06-12,Active
+1508,448,Travel Rewards,8000,2022-10-08,Active
+1509,449,Cash Back,3000,2023-08-27,Active
+1510,450,Business,2000,2025-09-01,Active
+1511,451,Platinum Charge,10000,2026-04-11,Active
+1512,452,Platinum Charge,5000,2026-05-08,
+1513,452,Business,5000,2024-03-24,Active
+1514,453,Travel Rewards,2000,2026-02-23,Active
+1515,454,Platinum Charge,15000,2025-04-03,Closed
+1516,455,Platinum Charge,3000,2026-03-18,Active
+1517,456,Travel Rewards,5000,2026-03-21,Closed
+1518,457,Business,5000,2022-02-04,Delinquent
+1519,458,Business,5000,2026-03-21,Active
+1520,459,Business,3000,2025-11-03,Active
+1521,459,Cash Back,3000,2026-01-28,Closed
+1522,460,Cash Back,2000,2023-09-19,Delinquent
+1523,461,Cash Back,5000,2026-06-10,Delinquent
+1524,462,Travel Rewards,8000,2025-02-23,Active
+1525,463,Travel Rewards,8000,2022-05-20,Active
+1526,464,Cash Back,10000,2024-10-19,Delinquent
+1527,465,Cash Back,15000,2026-01-12,Active
+1528,466,Cash Back,5000,2026-01-20,Active
+1529,466,Business,2000,2026-01-29,Active
+1530,467,Platinum Charge,3000,2024-05-12,Active
+1531,468,Business,10000,2025-08-14,Active
+1532,469,Travel Rewards,3000,2026-02-09,Active
+1533,469,Business,5000,2026-06-01,Active
+1534,470,Travel Rewards,10000,2026-06-11,Active
+1535,471,Business,2000,2025-08-12,Active
+1536,472,Travel Rewards,25000,2026-05-24,Active
+1537,473,Travel Rewards,5000,2024-11-25,Closed
+1538,474,Business,15000,2026-01-15,
+1539,475,platinum charge,5000,2026-06-11,Active
+1540,476,Business,25000,2023-05-22,Active
+1541,477,Business,2000,2025-08-29,Active
+1542,478,Cash Back,8000,2025-10-21,Delinquent
+1543,479,cash back,10000,2025-02-26,Active
+1544,480,cash back,3000,2026-05-16,
+1545,480,Cash Back,2000,2026-05-04,Active
+1546,481,Business,5000,2026-04-22,Closed
+1547,482,Platinum Charge,5000,2026-02-01,Active
+1548,483,Platinum Charge,3000,2025-11-14,Active
+1549,483,Platinum Charge,5000,2025-06-24,Active
+1550,484,Cash Back,10000,2025-06-18,
+1551,485,platinum charge,10000,2026-04-01,Active
+1552,486,Cash Back,15000,2026-02-28,Active
+1553,487,Business,5000,2024-07-30,Active
+1554,488,Platinum Charge,2000,2023-04-10,Active
+1555,489,Travel Rewards,25000,2025-04-21,Active
+1556,490,Platinum Charge,25000,2025-10-04,
+1557,491,Cash Back,5000,2024-03-26,Active
+1558,492,Cash Back,8000,2025-05-05,Active
+1559,493,Business,2000,2024-08-29,Active
+1560,494,Cash Back,3000,2022-06-04,Active
+1561,494,travel rewards,5000,2022-04-06,Active
+1562,495,Cash Back,5000,2022-11-13,Delinquent
+1563,496,Cash Back,2000,2022-02-01,Active
+1564,497,Cash Back,5000,2025-07-14,Active
+1565,498,Platinum Charge,5000,2026-04-25,Active
+1566,498,Business,3000,2023-07-18,Active
+1567,499,Business,15000,2024-12-05,Active
+1568,499,Travel Rewards,15000,2022-06-12,
+1569,500,Platinum Charge,10000,2026-03-26,Active
